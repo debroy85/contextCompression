@@ -1,0 +1,31 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Jupyter / Colab Checkpoints
+.ipynb_checkpoints/
+
+# Datasets & Archives (Downloaded automatically in Cell 1)
+longbench_data/
+*.jsonl
+*.zip
+
+# Model Weights & Hugging Face Cache
+*.safetensors
+*.bin
+*.pt
+*.pth
+.cache/
+
+# Secrets & Environment Variables
+.env
+
+# OS & IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

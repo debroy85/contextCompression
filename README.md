@@ -71,34 +71,44 @@ Evaluated on **LongBench** (`qasper`, `hotpotqa`, `gov_report`) using `Qwen2.5-7
 
 | Accuracy vs. Compression Ratio | End-to-End TTFT Latency |
 | :---: | :---: |
-| ![Accuracy vs Ratio](ahcc_accuracy_vs_ratio.png) | ![TTFT Latency](ahcc_ttft_latency.png) |
+| ![Accuracy vs Ratio](results/figures/ahcc_accuracy_vs_ratio.png) | ![TTFT Latency](results/figures/ahcc_ttft_latency.png) |
 
 ---
 
 ## Repository Structure
 
 ```text
-.
-├── AHCC_MTech_Thesis.ipynb        # End-to-end runnable Google Colab notebook
-├── table_5_3_raw_logs.csv         # Raw per-sample logs for main benchmarks
-├── table_5_4_ablation_logs.csv    # Raw per-sample logs for ablation study
-├── ahcc_accuracy_vs_ratio.png     # Accuracy vs. compression ratio plot
-├── ahcc_ttft_latency.png          # End-to-end TTFT latency comparison plot
-└── README.md
+contextCompression/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── notebooks/
+│   └── AHCC_MTech_Thesis.ipynb          # End-to-end runnable Google Colab notebook
+└── results/
+    ├── logs/
+    │   ├── table_5_3_raw_logs.csv       # Raw per-sample logs for main benchmarks
+    │   └── table_5_4_ablation_logs.csv  # Raw per-sample logs for ablation study
+    └── figures/
+        ├── ahcc_accuracy_vs_ratio.png   # Accuracy vs. compression ratio plot
+        └── ahcc_ttft_latency.png        # End-to-end TTFT latency comparison plot
 ```
 
 ---
 
-## Quickstart (Google Colab)
+## Quickstart
 
-1. Open `AHCC_MTech_Thesis.ipynb` in **Google Colab**.
+### Google Colab (Recommended)
+
+1. Open `notebooks/AHCC_MTech_Thesis.ipynb` in **Google Colab**.
 2. Set runtime to **T4 GPU** (`Runtime → Change runtime type → T4 GPU`).
 3. Run Cells 1–4 sequentially.
 
 ### Local Environment Setup (CUDA GPU Required)
 
 ```bash
-pip install transformers accelerate bitsandbytes sentence-transformers llmlingua rouge-score huggingface_hub matplotlib pandas tqdm
+git clone [https://github.com/](https://github.com/)debroy85/contextCompression.git
+cd contextCompression
+pip install -r requirements.txt
 ```
 
 ### Models & Datasets Used
